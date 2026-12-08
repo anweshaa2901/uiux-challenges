@@ -12,7 +12,6 @@ Don't worry about making it visually perfect. This challenge is all about unders
 - **Title:** Study Planner Website Wireframe
 - **Category:** UI/UX Design
 - **Tool:** Figma
-- **Difficulty:** Beginner
 - **Deadline:** 07/12/2026
 
 
