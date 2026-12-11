@@ -10,14 +10,14 @@ prototype link - https://www.figma.com/proto/5P3akezGP3wTwYAXG7C5rW/Challenge-01
 
 ## Screens
 ### 1. Dashboard
-!![the overview](image.png)
+!![the overview](screens/dashboard.png)
 
 ### 2. Tasks
-![A grayscale Tasks page for a study planner on a desktop-sized interface. The top navigation reads Study Planner, Dashboard, Tasks, Schedule, and User profile. The Tasks section shows 7 tasks, 5 pending, 2 completed, plus an Add Task button. A search bar and filters labeled All, Pending, and Completed appear above a table with Task name, Subject, Priority, Due date, Status, and Actions columns. Listed tasks include Math homework – chapter 5, Biology lab report, History essay draft, Chemistry quiz prep, Group project outline, Read English novel ch. 1-3, and Submit physics worksheet. The bottom reads Showing 1-7 of 7 tasks with Prev, 1, and Next controls.](image-1.png)
+![A grayscale Tasks page for a study planner on a desktop-sized interface. The top navigation reads Study Planner, Dashboard, Tasks, Schedule, and User profile. The Tasks section shows 7 tasks, 5 pending, 2 completed, plus an Add Task button. A search bar and filters labeled All, Pending, and Completed appear above a table with Task name, Subject, Priority, Due date, Status, and Actions columns. Listed tasks include Math homework – chapter 5, Biology lab report, History essay draft, Chemistry quiz prep, Group project outline, Read English novel ch. 1-3, and Submit physics worksheet. The bottom reads Showing 1-7 of 7 tasks with Prev, 1, and Next controls.](screens/tasks.png)
 
 
 ### 3. Schedule
-![Weekly study schedule for Oct 14 to Oct 20, 2024 with a grid of class times and subjects in a clean grayscale page. Text includes Study Planner, Dashboard, Tasks, Schedule, User profile, Weekly Schedule, Prev week, Today, Next week, Add Class, and Oct 14 - Oct 20, 2024. Scheduled classes include Chemistry, Math, Biology, Physics, History, Lab, English, Review, and Study group; Room numbers and lesson times are labeled from 08:00 to 15:00.](image-2.png)
+![Weekly study schedule for Oct 14 to Oct 20, 2024 with a grid of class times and subjects in a clean grayscale page. Text includes Study Planner, Dashboard, Tasks, Schedule, User profile, Weekly Schedule, Prev week, Today, Next week, Add Class, and Oct 14 - Oct 20, 2024. Scheduled classes include Chemistry, Math, Biology, Physics, History, Lab, English, Review, and Study group; Room numbers and lesson times are labeled from 08:00 to 15:00.](screens/schedule.png)
 
 ## Design Explanation
 I used a persistent left sidebar across all three pages so students can switch between their overview, task list, and weekly timetable without losing context. On the Dashboard, progress metrics sit at the top for quick scanning, followed by a two-column split separating upcoming tasks from today's schedule. The Tasks and Schedule pages prioritize scannable rows and a standard 7-day grid so deadlines and study blocks are immediately clear.
