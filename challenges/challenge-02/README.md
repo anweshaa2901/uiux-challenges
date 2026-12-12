@@ -14,7 +14,7 @@ Instead of a basic grayscale wireframe, this time you are building a rich, visua
 - **Title:** Sneaker Showcase Website UI Design
 - **Category:** UI/UX Design
 - **Tool:** Figma
-- **Deadline:** 20/12/2026
+- **Deadline:** 27/12/2026
 
 ---
 
